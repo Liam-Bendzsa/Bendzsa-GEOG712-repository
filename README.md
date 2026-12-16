@@ -32,6 +32,18 @@ the results and methodologies of my research openly because open tool
 and data sharing is a priority of the
 *[TransLAB](https://experts.mcmaster.ca/people/scottdm)*.
 
+### Thesis Writing
+
+I have decide to write my thesis directly within the powers of an R
+Markdown document. While it might not have all of the handy user
+interfaces, and buttons that I am used to from year of writing things in
+Word, it will format my papers/thesis automatically. It will also make
+them more accessible and reproducible, like the title of the course I am
+writing this for. To practice this, I have included a part of my
+undergraduate thesis in the McMaster thesis format
+([macdown](https://github.com/paezha/macdown)). This can be found in the
+Battery Literature Review folder.
+
 ### Data Management
 
 **Data Backup**: Files will be stored locally, on a private repository
