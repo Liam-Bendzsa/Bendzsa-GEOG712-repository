@@ -42,7 +42,7 @@ them more accessible and reproducible, like the title of the course I am
 writing this for. To practice this, I have included a part of my
 undergraduate thesis in the McMaster thesis format
 ([macdown](https://github.com/paezha/macdown)). This can be found in the
-Battery Literature Review folder.
+Battery Literature Review project which can be found [here]().
 
 ### Data Management
 
